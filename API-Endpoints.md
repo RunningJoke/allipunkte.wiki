@@ -16,5 +16,11 @@ Request Body
 
 **targetAmount** : Integer
 
+_optional_
+
+**isAdmin** : Boolean
+
+**isCreator** : Boolean
+
 
 
