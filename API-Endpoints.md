@@ -4,17 +4,17 @@ POST /api/users
 
 Request Body
 
-**firstname ** : String
+**firstname** : String
 
-**lastname ** : String
+**lastname** : String
 
-**username ** : String (unique)
+**username** : String (unique)
 
-**mail ** : String
+**mail** : String
 
-**license ** : String
+**license** : String
 
-**targetAmount ** : Integer
+**targetAmount** : Integer
 
 
 
